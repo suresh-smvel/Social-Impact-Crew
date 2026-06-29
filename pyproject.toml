@@ -1,0 +1,22 @@
+[project]
+name = "social-impact-crew"
+version = "0.1.0"
+description = "AI-powered weather, pollution, and Tanglish meme generator."
+requires-python = ">=3.10"
+dependencies = [
+    "crewai==1.15.1",
+    "groq==0.37.1",
+    "litellm==1.90.0",
+    "python-dotenv==1.2.2",
+    "requests==2.34.2",
+]
+
+[project.scripts]
+social-impact-crew = "social_impact_crew.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

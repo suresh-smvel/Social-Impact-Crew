@@ -1,5 +1,6 @@
 from crewai import Agent, Task
 
+
 weather_agent = Agent(
     role="Weather Expert",
     goal="Explain weather conditions",
@@ -9,7 +10,8 @@ weather_agent = Agent(
 weather_task = Task(
     description="Explain why summer is hot.",
     agent=weather_agent,
-    expected_output="Simple explanation"
+    expected_output="Simple explanation",
 )
 
 print(weather_task.description)
+

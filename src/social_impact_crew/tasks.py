@@ -1,8 +1,34 @@
 from crewai import Task
-from meme_agent import meme_agent
+
+from .agents import meme_agent, pollution_agent, weather_agent
+
+
+weather_task = Task(
+    description="""
+    Analyze the weather of the given city.
+
+    City: {city}
+
+    Explain it simply.
+    """,
+    expected_output="Simple explanation",
+    agent=weather_agent,
+)
+
+pollution_task = Task(
+    description="""
+    Analyze pollution levels for the given city.
+
+    City: {city}
+
+    Give a simple pollution report.
+    """,
+    expected_output="Simple pollution report",
+    agent=pollution_agent,
+)
+
 
 def create_meme_task(weather_report, pollution_report, meme_style):
-
     return Task(
         description=f"""
 You are a Chennai meme creator.
@@ -32,10 +58,10 @@ STRICT RULES:
   Therikka
 
 Style Guide:
-- Funny → Comedy
-- Savage → Roast people
-- Motivational → Inspire people
-- Instagram → Reel caption style
+- Funny -> Comedy
+- Savage -> Roast people
+- Motivational -> Inspire people
+- Instagram -> Reel caption style
 
 Use 2-4 emojis.
 
@@ -43,8 +69,7 @@ Maximum 60 words.
 
 Output ONLY the meme.
 """,
-
         expected_output="One Tanglish awareness meme.",
-
         agent=meme_agent,
     )
+
