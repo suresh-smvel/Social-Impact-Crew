@@ -360,7 +360,7 @@ Master of Computer Applications (MCA)
 
 Sathyabama Institute of Science and Technology
 
-GitHub: https://github.com/yourusername
+GitHub: https://github.com/suresh-smvel
 
 ---
 
