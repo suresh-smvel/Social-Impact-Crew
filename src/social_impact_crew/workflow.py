@@ -13,7 +13,7 @@ from .services import (
 
 load_dotenv()
 
-GROQ_MODEL = "groq/llama-3.3-70b-versatile"
+GROQ_MODEL = "groq/openai/gpt-oss-120b"
 GROQ_BASE_URL = "https://api.groq.com/openai/v1"
 
 
